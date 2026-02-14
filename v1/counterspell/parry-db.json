@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "heroes": {
+    "abrams": {
+      "modes": {
+        "charge": {
+          "type": "particle",
+          "id": "particles/abilities/abrams/abrams_charge.vpcf",
+          "check_collision": true,
+          "hull_width": 85,
+          "speed": 1200
+        },
+        "seismic": {
+          "type": "modifier",
+          "pattern": "bull_leap_boosting_crash",
+          "delay": 0.0,
+          "radius_sqr": 144400
+        }
+      }
+    },
+    "bebop": {
+      "modes": {
+        "hook": {
+          "type": "bullet",
+          "weapon": "citadel_ability_hook",
+          "delay": 0.0,
+          "max_range": 1972
+        },
+        "sticky": {
+          "type": "modifier",
+          "pattern": "sticky_bomb_attached",
+          "delay": 2.8,
+          "self_only": true
+        }
+      }
+    },
+    "billy": {
+      "modes": {
+        "bashdown": {
+          "type": "particle",
+          "id": "particles/abilities/punkgoat/punkgoat_bashdown_bat.vpcf",
+          "delay": 0.36,
+          "radius_sqr": 490000
+        },
+        "rising_ram": {
+          "type": "particle",
+          "id": "particles/abilities/punkgoat/punkgoat_dash.vpcf",
+          "check_collision": true,
+          "hull_width": 75,
+          "speed": 1400
+        },
+        "chaingang": {
+          "type": "modifier",
+          "pattern": "ability_punkgoat_tether/tether",
+          "delay": 2.6,
+          "self_only": true
+        }
+      }
+    },
+    "calico": {
+      "modes": {
+        "grenade": {
+          "type": "projectile",
+          "class": "C_CitadelProjectile",
+          "particles": ["nano_cluster_grenade"],
+          "use_trajectory": true,
+          "speed": 2500,
+          "gravity": 392
+        },
+        "dash": {
+          "type": "particle",
+          "id": "particles/abilities/nano/nano_dash_instant.vpcf",
+          "check_collision": true,
+          "hull_width": 60,
+          "speed": 2000,
+          "min_dot": 0.7
+        },
+        "ult": {
+          "type": "modifier",
+          "pattern": "shadow_pulse",
+          "delay": 2.9,
+          "radius_sqr": 250000
+        },
+        "pulse": {
+          "type": "modifier",
+          "id": "ability_nano_shadow_pulse/channeling",
+          "delay": 2.8,
+          "radius_sqr": 56250
+        }
+      }
+    },
+    "doorman": {
+      "modes": {
+        "cart": {
+          "type": "projectile",
+          "class": "C_Projectile_Doorman_Cart_Projectile",
+          "dist": 400
+        },
+        "hotel": {
+          "type": "modifier",
+          "pattern": "damage_timer",
+          "delay": 6.4,
+          "self_only": true
+        }
+      }
+    },
+    "drifter": {
+      "modes": {
+        "mark": {
+          "type": "bullet",
+          "weapon": "drifter_shadow_mark",
+          "delay": 0.0,
+          "max_range": 1500
+        }
+      }
+    },
+    "dynamo": {
+      "modes": {
+        "stomp": {
+          "type": "projectile",
+          "class": "C_Projectile_Stomp_Projectile",
+          "dist": 400
+        },
+        "singularity": {
+          "type": "state",
+          "state_name": "MODIFIER_STATE_BUSY_WITH_ACTION",
+          "radius_sqr": 78400
+        }
+      }
+    },
+    "geist": {
+      "modes": {
+        "bomb": {
+          "type": "projectile",
+          "class": "C_Citadel_Projectile_BloodBomb",
+          "dist": 360,
+          "timed_fuse": 0.65
+        },
+        "life_drain": {
+          "type": "modifier",
+          "pattern": "modifier_life_drain",
+          "delay": 0.0,
+          "self_only": true
+        },
+        "swap": {
+          "type": "modifier",
+          "pattern": "modifier_healthswap_precast",
+          "delay": 0.0,
+          "radius_sqr": 67600
+        }
+      }
+    },
+    "grey_talon": {
+      "modes": {
+        "owl": {
+          "type": "projectile",
+          "class": "C_Citadel_Projectile_Guided_Arrow",
+          "dist": 480
+        },
+        "charged_shot": {
+          "type": "bullet",
+          "weapon": "ability_charged_shot",
+          "delay": 0.0,
+          "max_range": 2500
+        }
+      }
+    },
+    "haze": {
+      "modes": {
+        "dagger": {
+          "type": "bullet",
+          "weapon": "ability_sleep_dagger",
+          "delay": 0.0,
+          "max_range": 2000
+        }
+      }
+    },
+    "holiday": {
+      "modes": {
+        "lasso": {
+          "type": "particle",
+          "id": "particles/abilities/astro/astro_lasso_preview.vpcf",
+          "delay": 0.1,
+          "radius_sqr": 1322500
+        },
+        "lasso_mod": {
+          "type": "modifier",
+          "pattern": "gravity_lasso_enemy",
+          "delay": 0.0,
+          "self_only": true
+        }
+      }
+    },
+    "infernus": {
+      "modes": {
+        "ult": {
+          "type": "modifier",
+          "pattern": "firebomb",
+          "delay": 2.9,
+          "radius_sqr": 2250000,
+          "damage_radius_sqr": 640000
+        }
+      }
+    },
+    "ivy": {
+      "modes": {
+        "air_drop": {
+          "type": "particle",
+          "id": "particles/abilities/tengu/tengu_grenade_explode.vpcf",
+          "delay": 0.0,
+          "radius_sqr": 230400
+        },
+        "stone_form": {
+          "type": "state",
+          "state_name": "MODIFIER_STATE_INVULNERABLE",
+          "state_combo": [
+            "MODIFIER_STATE_BREAK_ICE_PATH",
+            "MODIFIER_STATE_BUSY_WITH_ACTION",
+            "MODIFIER_STATE_INVULNERABLE",
+            "MODIFIER_STATE_KNOCKDOWN_IMMUNE"
+          ],
+          "radius_sqr": 102400
+        }
+      }
+    },
+    "kelvin": {
+      "modes": {
+        "grenade": {
+          "type": "bullet",
+          "weapon": "ability_ice_grenade",
+          "delay": 0.0,
+          "max_range": 2000
+        }
+      }
+    },
+    "lash": {
+      "modes": {
+        "ground_strike": {
+          "type": "particle",
+          "id": "particles/abilities/lash/lash_ground_strike_preview_cone_projection_v2.vpcf",
+          "delay": 0.0
+        },
+        "ult_lock": {
+          "type": "modifier",
+          "id": "citadel_ability_lash_ultimate/lockon",
+          "delay": 0.3,
+          "self_only": true
+        },
+        "ult_throw": {
+          "type": "particle",
+          "id": "particles/abilities/lash/lash_ultimate_throw_target_cable.vpcf",
+          "delay": 0.0
+        },
+        "ult_scan": {
+          "type": "state",
+          "state_name": "MODIFIER_STATE_ULTING",
+          "radius_sqr": 1440000,
+          "ignore_z": true,
+          "delay": 0.05
+        }
+      }
+    },
+    "mirage": {
+      "modes": {
+        "scarabs": {
+          "type": "bullet",
+          "weapon": "mirage_fire_beetles",
+          "delay": 0.0
+        }
+      }
+    },
+    "mo_krill": {
+      "modes": {
+        "burrow": {
+          "type": "modifier",
+          "pattern": "modifier_spin",
+          "delay": 0.0,
+          "radius_sqr": 40000
+        },
+        "combo": {
+          "type": "modifier",
+          "pattern": "modifier_ult_combo_target",
+          "delay": 0.0,
+          "self_only": true
+        }
+      }
+    },
+    "paige": {
+      "modes": {
+        "charge": {
+          "type": "projectile",
+          "class": "C_Projectile_KnightCharge_Projectile",
+          "dist": 400
+        },
+        "read": {
+          "type": "modifier",
+          "pattern": "slowmodifier",
+          "delay": 1.1,
+          "self_only": true
+        }
+      }
+    },
+    "paradox": {
+      "modes": {
+        "carbine": {
+          "type": "bullet",
+          "weapon": "citadel_weapon_chrono_set",
+          "delay": 0.0,
+          "max_range": 2000
+        },
+        "swap": {
+          "type": "bullet",
+          "weapon": "citadel_ability_chrono_swap",
+          "delay": 0.0,
+          "max_range": 1800
+        }
+      }
+    },
+    "pocket": {
+      "modes": {
+        "affliction": {
+          "type": "particle",
+          "id": "particles/abilities/pocket/pocket_affliction_cast.vpcf",
+          "delay": 0.4,
+          "radius_sqr": 360000
+        },
+        "suitcase": {
+          "type": "particle",
+          "id": "particles/abilities/pocket/pocket_satchel_detonation.vpcf",
+          "delay": 0.12,
+          "radius_sqr": 230400
+        }
+      }
+    },
+    "rem": {
+      "modes": {
+        "pillow": {
+          "type": "projectile",
+          "class": "C_CitadelProjectile",
+          "particles": ["familiar_pillow_projectile"],
+          "use_trajectory": true,
+          "speed": 1300,
+          "gravity": 392
+        },
+        "naptime": {
+          "type": "modifier",
+          "pattern": "staring",
+          "delay": 1.6,
+          "self_only": true
+        }
+      }
+    },
+    "seven": {
+      "modes": {
+        "static": {
+          "type": "modifier",
+          "pattern": "staticcharge",
+          "delay": 3.3,
+          "self_only": true
+        }
+      }
+    },
+    "shiv": {
+      "modes": {
+        "dagger": {
+          "type": "bullet",
+          "weapon": "citadel_ability_shiv_dagger",
+          "delay": 0.0
+        },
+        "kill": {
+          "type": "modifier",
+          "pattern": "killingblow_leap",
+          "delay": 0.0,
+          "radius_sqr": 562500
+        }
+      }
+    },
+    "sinclair": {
+      "modes": {
+        "bolt": {
+          "type": "projectile",
+          "class": "CCitadel_Projectile_MagicBolt",
+          "dist": 250,
+          "check_dot": true,
+          "min_dot": 0.95
+        },
+        "hex": {
+          "type": "modifier",
+          "pattern": "hexarea_modifier",
+          "delay": 0.7,
+          "radius_sqr": 57600
+        }
+      }
+    },
+    "vindicta": {
+      "modes": {
+        "crow": {
+          "type": "bullet",
+          "weapon": "citadel_ability_hornet_sting",
+          "delay": 0.0
+        },
+        "stake": {
+          "type": "bullet",
+          "weapon": "citadel_ability_hornet_chain",
+          "delay": 0.0
+        }
+      }
+    },
+    "viscous": {
+      "modes": {
+        "splatter": {
+          "type": "projectile",
+          "class": "C_Citadel_Projectile_Viscous_GooGrenade",
+          "dist": 200
+        }
+      }
+    },
+    "victor": {
+      "modes": {
+        "revive": {
+          "type": "modifier",
+          "pattern": "reviving",
+          "delay": 2.75,
+          "radius_sqr": 360000
+        }
+      }
+    },
+    "vyper": {
+      "modes": {
+        "venom": {
+          "type": "modifier",
+          "pattern": "viper_venom_modifier",
+          "delay": 2.75,
+          "self_only": true
+        },
+        "screwjab": {
+          "type": "bullet",
+          "weapon": "ability_viper_debuffdagger",
+          "delay": 0.0
+        },
+        "bola": {
+          "type": "bullet",
+          "weapon": "ability_viper_petrifybola",
+          "delay": 0.0
+        }
+      }
+    },
+    "warden": {
+      "modes": {
+        "lockdown": {
+          "type": "modifier",
+          "pattern": "lockdown_debuff",
+          "delay": 2.6,
+          "self_only": true
+        },
+        "flask": {
+          "type": "projectile",
+          "class": "C_CitadelProjectile",
+          "particles": ["warden_alchemical_flask_projectile"],
+          "dist": 320
+        }
+      }
+    },
+    "wraith": {
+      "modes": {
+        "tk": {
+          "type": "projectile",
+          "class": "C_CitadelTrackedProjectile",
+          "dist": 200
+        },
+        "cards": {
+          "type": "projectile",
+          "class": "C_CitadelPositionHomingProjectile",
+          "dist": 300,
+          "check_dot": true,
+          "min_dot": 0.9
+        }
+      }
+    },
+    "yamato": {
+      "modes": {
+        "slash": {
+          "type": "state",
+          "state_name": "MODIFIER_STATE_POWER_SLASHING",
+          "radius_sqr": 1000000
+        },
+        "strike": {
+          "type": "modifier",
+          "pattern": "ability_flying_strike/target",
+          "delay": 0.0,
+          "self_only": true
+        }
+      }
+    }
+  }
+}

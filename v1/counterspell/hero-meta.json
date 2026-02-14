@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "heroes": {
+    "abrams": {
+      "name": "Abrams",
+      "icon": "panorama/images/heroes/bull_sm_psd.vtex_c",
+      "hero_id": "hero_atlas",
+      "alt_hero_id": "hero_bull"
+    },
+    "bebop": {
+      "name": "Bebop",
+      "icon": "panorama/images/heroes/bebop_sm_psd.vtex_c",
+      "hero_id": "hero_bebop"
+    },
+    "billy": {
+      "name": "Billy",
+      "icon": "panorama/images/heroes/punkgoat_sm_psd.vtex_c",
+      "hero_id": "hero_punkgoat"
+    },
+    "calico": {
+      "name": "Calico",
+      "icon": "panorama/images/heroes/nano_sm_psd.vtex_c",
+      "hero_id": "hero_nano"
+    },
+    "doorman": {
+      "name": "Doorman",
+      "icon": "panorama/images/heroes/doorman_sm_psd.vtex_c",
+      "hero_id": "hero_doorman",
+      "alt_hero_id": "hero_doorman_alt"
+    },
+    "drifter": {
+      "name": "Drifter",
+      "icon": "panorama/images/heroes/drifter_sm_psd.vtex_c",
+      "hero_id": "hero_drifter"
+    },
+    "dynamo": {
+      "name": "Dynamo",
+      "icon": "panorama/images/heroes/sumo_psd.vtex_c",
+      "hero_id": "hero_dynamo"
+    },
+    "geist": {
+      "name": "Lady Geist",
+      "icon": "panorama/images/heroes/spectre_sm_psd.vtex_c",
+      "hero_id": "hero_ghost"
+    },
+    "grey_talon": {
+      "name": "Grey Talon",
+      "icon": "panorama/images/heroes/archer_sm_psd.vtex_c",
+      "hero_id": "hero_orion"
+    },
+    "haze": {
+      "name": "Haze",
+      "icon": "panorama/images/heroes/haze_psd.vtex_c",
+      "hero_id": "hero_haze"
+    },
+    "holiday": {
+      "name": "Holiday",
+      "icon": "panorama/images/heroes/astro_psd.vtex_c",
+      "hero_id": "hero_astro"
+    },
+    "infernus": {
+      "name": "Infernus",
+      "icon": "panorama/images/heroes/inferno_psd.vtex_c",
+      "hero_id": "hero_inferno"
+    },
+    "ivy": {
+      "name": "Ivy",
+      "icon": "panorama/images/heroes/tengu_sm_psd.vtex_c",
+      "hero_id": "hero_tengu"
+    },
+    "kelvin": {
+      "name": "Kelvin",
+      "icon": "panorama/images/heroes/kelvin_sm_psd.vtex_c",
+      "hero_id": "hero_kelvin"
+    },
+    "lash": {
+      "name": "Lash",
+      "icon": "panorama/images/heroes/lash_sm_psd.vtex_c",
+      "hero_id": "hero_lash"
+    },
+    "mirage": {
+      "name": "Mirage",
+      "icon": "panorama/images/heroes/mirage_sm_psd.vtex_c",
+      "hero_id": "hero_mirage"
+    },
+    "mo_krill": {
+      "name": "Mo & Krill",
+      "icon": "panorama/images/heroes/digger_sm_psd.vtex_c",
+      "hero_id": "hero_krill"
+    },
+    "paige": {
+      "name": "Paige",
+      "icon": "panorama/images/heroes/bookworm_psd.vtex_c",
+      "hero_id": "hero_bookworm"
+    },
+    "paradox": {
+      "name": "Paradox",
+      "icon": "panorama/images/heroes/chrono_psd.vtex_c",
+      "hero_id": "hero_chrono"
+    },
+    "pocket": {
+      "name": "Pocket",
+      "icon": "panorama/images/heroes/synth_psd.vtex_c",
+      "hero_id": "hero_synth"
+    },
+    "rem": {
+      "name": "Rem",
+      "icon": "panorama/images/heroes/familiar_sm_psd.vtex_c",
+      "hero_id": "hero_familiar"
+    },
+    "seven": {
+      "name": "Seven",
+      "icon": "panorama/images/heroes/gigawatt_psd.vtex_c",
+      "hero_id": "hero_gigawatt"
+    },
+    "shiv": {
+      "name": "Shiv",
+      "icon": "panorama/images/heroes/shiv_psd.vtex_c",
+      "hero_id": "hero_shiv"
+    },
+    "sinclair": {
+      "name": "Sinclair",
+      "icon": "panorama/images/heroes/magician_sm_psd.vtex_c",
+      "hero_id": "hero_magician"
+    },
+    "vindicta": {
+      "name": "Vindicta",
+      "icon": "panorama/images/heroes/hornet_sm_psd.vtex_c",
+      "hero_id": "hero_hornet"
+    },
+    "viscous": {
+      "name": "Viscous",
+      "icon": "panorama/images/heroes/viscous_sm_psd.vtex_c",
+      "hero_id": "hero_viscous"
+    },
+    "victor": {
+      "name": "Victor",
+      "icon": "panorama/images/heroes/frank_sm_psd.vtex_c",
+      "hero_id": "hero_frank"
+    },
+    "vyper": {
+      "name": "Vyper",
+      "icon": "panorama/images/heroes/kali_sm_psd.vtex_c",
+      "hero_id": "hero_viper"
+    },
+    "warden": {
+      "name": "Warden",
+      "icon": "panorama/images/heroes/warden_psd.vtex_c",
+      "hero_id": "hero_warden"
+    },
+    "wraith": {
+      "name": "Wraith",
+      "icon": "panorama/images/heroes/wraith_psd.vtex_c",
+      "hero_id": "hero_wraith"
+    },
+    "yamato": {
+      "name": "Yamato",
+      "icon": "panorama/images/heroes/yamato_sm_psd.vtex_c",
+      "hero_id": "hero_yamato"
+    }
+  },
+  "hero_overrides": {
+    "hero_synth": {
+      "name": "Pocket",
+      "ui_key": "use_pocket",
+      "label": "Use Satchel (3)",
+      "input_bit": "IN_ABILITY3"
+    },
+    "hero_yamato": {
+      "name": "Yamato",
+      "ui_key": "use_yamato",
+      "label": "Use Transform (4)",
+      "input_bit": "IN_ABILITY4"
+    },
+    "hero_mina": {
+      "name": "Mina",
+      "ui_key": "use_mina",
+      "label": "Use (2)",
+      "input_bit": "IN_ABILITY2"
+    },
+    "hero_fencer": {
+      "name": "Apollo",
+      "ui_key": "use_apollo",
+      "label": "Use Riposte (2)",
+      "input_bit": "IN_ABILITY2"
+    }
+  }
+}

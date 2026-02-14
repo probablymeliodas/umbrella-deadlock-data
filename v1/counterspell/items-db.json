@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "generic": ["projectiles", "tracked_projectiles"],
+    "specific": [
+      "cold_front", "curse", "decay", "disarming_hex", "focus_lens",
+      "knockdown", "rusted_barrel", "silence_wave", "slowing_hex",
+      "spirit_sap", "vortex_web"
+    ]
+  },
+  "items": {
+    "projectiles": {
+      "name": "Projectiles",
+      "default": true,
+      "tooltip": "Projectile scan (medium cost) - Parries ALL regular projectiles (generic fallback)"
+    },
+    "tracked_projectiles": {
+      "name": "Tracked Projectiles",
+      "default": true,
+      "tooltip": "Projectile scan (medium cost) - Parries ALL tracking projectiles (generic fallback)"
+    },
+    "curse": {
+      "name": "Curse",
+      "default": false,
+      "type": "projectile",
+      "class": "C_CitadelTrackedProjectile",
+      "particle": "particles/upgrades/upgrade_glitch_projectile.vpcf",
+      "speed": 1600,
+      "dist": 800,
+      "tooltip": "Interrupts Spirit damage & healing reduction"
+    },
+    "decay": {
+      "name": "Decay",
+      "default": false,
+      "type": "projectile",
+      "class": "C_CitadelTrackedProjectile",
+      "particle": "particles/upgrades/rupture_projectile.vpcf",
+      "speed": 800,
+      "dist": 800,
+      "tooltip": "Interrupts DOT & heal reduction"
+    },
+    "slowing_hex": {
+      "name": "Slowing Hex",
+      "default": false,
+      "type": "projectile",
+      "class": "C_CitadelTrackedProjectile",
+      "particle": "particles/upgrades/upgrade_containment_projectile.vpcf",
+      "speed": 2106,
+      "dist": 1000,
+      "tooltip": "Interrupts movement slow projectile"
+    },
+    "spirit_sap": {
+      "name": "Spirit Sap",
+      "default": false,
+      "type": "projectile",
+      "class": "C_CitadelTrackedProjectile",
+      "particle": "particles/upgrades/spirit_sap_projectile.vpcf",
+      "speed": 2500,
+      "dist": 1600,
+      "tooltip": "Interrupts Spirit Steal projectile"
+    },
+    "disarming_hex": {
+      "name": "Disarming Hex",
+      "default": false,
+      "type": "projectile",
+      "class": "C_CitadelTrackedProjectile",
+      "particle": "particles/upgrades/disarming_hex_projectile.vpcf",
+      "speed": 2000,
+      "dist": 680,
+      "tooltip": "Interrupts Disarm projectile"
+    },
+    "rusted_barrel": {
+      "name": "Rusted Barrel",
+      "default": false,
+      "type": "projectile",
+      "class": "C_CitadelTrackedProjectile",
+      "particle": "particles/upgrades/rusted_magazine_projectile.vpcf",
+      "speed": 3000,
+      "dist": 1200,
+      "tooltip": "Interrupts fire rate debuff projectile"
+    },
+    "focus_lens": {
+      "name": "Focus Lens",
+      "default": false,
+      "type": "projectile",
+      "class": "C_CitadelTrackedProjectile",
+      "particle": "particles/upgrades/focus_lens_projectile.vpcf",
+      "speed": 2000,
+      "dist": 800,
+      "tooltip": "Interrupts zoom/damage amp projectile"
+    },
+    "silence_wave": {
+      "name": "Silence Wave",
+      "default": false,
+      "type": "projectile",
+      "class": "ConeWaveProjectile",
+      "particle": "particles/upgrades/silence_wave_projectile.vpcf",
+      "speed": 2200,
+      "dist": 1600,
+      "tooltip": "Interrupts Silence Wave (Cone Projectile)"
+    },
+    "knockdown": {
+      "name": "Knockdown",
+      "default": true,
+      "type": "modifier",
+      "pattern": "modifier_citadel_delayed_stun",
+      "delay": 1.6,
+      "tooltip": "Parries delayed stun effect (Modifier)"
+    },
+    "cold_front": {
+      "name": "Cold Front",
+      "default": false,
+      "type": "modifier",
+      "pattern": "modifier_item_cold_front_aoe",
+      "delay": 0.0,
+      "radius_sqr": 250000,
+      "tooltip": "Parries AOE freeze when cast nearby"
+    },
+    "vortex_web": {
+      "name": "Vortex Web",
+      "default": false,
+      "type": "particle",
+      "id": "particles/upgrades/aoe_root_preview.vpcf",
+      "delay": 0.0,
+      "radius_sqr": 619369,
+      "tooltip": "Parries Vortex Web throw/AOE"
+    }
+  }
+}

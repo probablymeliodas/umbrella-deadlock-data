@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "game": "deadlock",
+  "framework": "umbrella",
+  "datasets": {
+    "counterspell": {
+      "files": {
+        "parry_db": "counterspell/parry-db.json",
+        "items_db": "counterspell/items-db.json",
+        "hero_meta": "counterspell/hero-meta.json"
+      },
+      "description": "Auto-parry detection data: hero abilities, item effects, and hero metadata"
+    }
+  }
+}
